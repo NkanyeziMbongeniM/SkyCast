@@ -1,0 +1,96 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">SkyCast</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_title">Welcome to SkyCast</string>
+    <string name="sign_in_prompt">Sign in to continue</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="login_button_cd">Login button</string>
+    <string name="create_account">Create Account</string>
+    <string name="terms_privacy">By signing in, you agree to our Terms and Privacy Policy</string>
+    <string name="logo_description">SkyCast Logo</string>
+
+    <!-- Profile / Settings (your existing ones) -->
+    <string name="profile_title">Profile</string>
+    <string name="preferences_title">Preferences</string>
+    <string name="temperature_units">Temperature Units</string>
+    <string name="temperature_units_desc">Choose between Celsius and Fahrenheit</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dark_mode_desc">Switch to dark theme</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="push_notifications_desc">Weather alerts and updates</string>
+    <string name="saved_cities">Saved Cities</string>
+    <string name="manage_button">Manage</string>
+    <string name="language_label">Language</string>
+    <string name="language_desc">Select app language</string>
+    <string name="account_title">Account</string>
+    <string name="change_password">Change Password</string>
+    <string name="logout">Logout</string>
+    <string name="delete_account">Delete Account</string>
+
+    <string name="daily_weather_forecast">Daily Weather Forecast</string>
+    <string name="accuweather_logo_cd">AccuWeather Logo</string>
+
+    <!-- App info -->
+    <string name="signup_app_logo_cd">SkyCast Logo</string>
+
+    <!-- Sign Up Page -->
+    login-baba
+
+    <string name="signup_title">Join SkyCast</string>
+    <string name="signup_prompt">Create your account</string>
+    <string name="signup_display_name_hint">Display Name (Optional)</string>
+    <string name="signup_email_hint">Email</string>
+    <string name="signup_password_hint">Password</string>
+    <string name="signup_confirm_password_hint">Confirm Password</string>
+    <string name="signup_remember_me">Remember me</string>
+    <string name="signup_button">Create Account</string>
+    <string name="login_baba">Already have an account? Sign In</string>
+    <string name="signup_terms_privacy">By creating an account, you agree to our Terms and Privacy Policy</string>
+
+    <!-- Daily detail -->
+    <string name="back_arrow">←</string>
+    <string name="city_name_placeholder">City Name</string>
+    <string name="date_placeholder">Date</string>
+    <string name="day_icon_cd">Day weather icon</string>
+    <string name="night_icon_cd">Night weather icon</string>
+    <string name="day_label">Day</string>
+    <string name="night_label">Night</string>
+    <string name="clear_label">Clear</string>
+    <string name="temperature_range">Temperature Range</string>
+    <string name="high_label">High</string>
+    <string name="low_label">Low</string>
+    <string name="wind_label">Wind</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="uv_index_label">UV Index</string>
+    <string name="precipitation_label">Precipitation</string>
+    <string name="no_precipitation">No precipitation</string>
+    <string name="visibility_label">Visibility</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="clouds_label">Clouds</string>
+    <string name="sun_label">Sun</string>
+
+    <!-- OneDay fragment strings -->
+    <string name="hint_enter_city">Enter city name</string>
+    <string name="button_search_weather">Search Weather</string>
+    <string name="weather_description_placeholder">Weather Description</string>
+    <string name="feels_like_label">Feels Like</string>
+    <string name="error_loading_weather">Error loading weather data</string>
+
+    <!-- Saved Cities screen -->
+    <string name="saved_cities_title">Saved Cities</string>
+    <string name="add_city">Add City</string>
+    <string name="add_city_cd">Add a new city</string>
+    <string name="saved_cities_list_cd">List of saved cities</string>
+    <string name="no_cities_cd">No saved cities illustration</string>
+    <string name="no_saved_cities">No saved cities yet</string>
+    <string name="no_saved_cities_desc">Add cities to quickly check their weather</string>
+    <string name="quick_tips">Quick Tips:</string>
+    <string name="quick_tip_set_primary">Tap a city to set it as your primary location</string>
+    <string name="quick_tip_long_press_remove">Long press to remove a city</string>
+</resources>

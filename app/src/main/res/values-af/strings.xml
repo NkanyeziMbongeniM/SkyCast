@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyCast</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_title">Welkom by SkyCast</string>
+    <string name="sign_in_prompt">Meld aan om voort te gaan</string>
+    <string name="email_hint">E-pos</string>
+    <string name="password_hint">Wagwoord</string>
+    <string name="remember_me">Onthou my</string>
+    <string name="forgot_password">Wagwoord vergeet?</string>
+    <string name="login_button">Teken in</string>
+    <string name="login_button_cd">Teken in-knoppie</string>
+    <string name="create_account">Skep rekening</string>
+    <string name="terms_privacy">Deur aan te meld stem jy in met ons Terme en Privaatheidsbeleid</string>
+    <string name="logo_description">SkyCast-ikoon</string>
+
+    <!-- Profile / Settings -->
+    <string name="profile_title">Profiel</string>
+    <string name="preferences_title">Voorkeure</string>
+    <string name="temperature_units">Temperatuureenhede</string>
+    <string name="temperature_units_desc">Kies tussen Celsius en Fahrenheit</string>
+    <string name="dark_mode">Donker modus</string>
+    <string name="dark_mode_desc">Skakel na donker tema</string>
+    <string name="push_notifications">Stootkennisgewings</string>
+    <string name="push_notifications_desc">Weer waarskuwings en opdaterings</string>
+    <string name="saved_cities">Gestoorde stede</string>
+    <string name="manage_button">Beheer</string>
+    <string name="language_label">Taal</string>
+    <string name="language_desc">Kies app-taal</string>
+    <string name="account_title">Rekening</string>
+    <string name="change_password">Verander wagwoord</string>
+    <string name="logout">Teken uit</string>
+    <string name="daily_weather_forecast">Daaglikse Weer Voorspelling</string>
+    <string name="accuweather_logo_cd">AccuWeather Logo</string>
+    <string name="delete_account">Verwyder rekening</string>
+
+    <string name="back_arrow">←</string>
+    <string name="city_name_placeholder">Stad</string>
+    <string name="date_placeholder">Datum</string>
+    <string name="day_icon_cd">Dagweer-ikoon</string>
+    <string name="night_icon_cd">Nagweer-ikoon</string>
+    <string name="day_label">Dag</string>
+    <string name="night_label">Nag</string>
+    <string name="clear_label">Helder</string>
+    <string name="temperature_range">Temperatuur-bereik</string>
+    <string name="high_label">Hoog</string>
+    <string name="low_label">Laag</string>
+    <string name="wind_label">Wind</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="uv_index_label">UV-indeks</string>
+    <string name="precipitation_label">Neerslag</string>
+    <string name="no_precipitation">Geen neerslag</string>
+    <string name="visibility_label">Sigbaarheid</string>
+    <string name="pressure_label">Druk</string>
+    <string name="clouds_label">Wolke</string>
+    <string name="sun_label">Son</string>
+
+    <string name="hint_enter_city">Voer stad se naam in</string>
+    <string name="button_search_weather">Soek Weer</string>
+    <string name="weather_description_placeholder">Weerbeskrywing</string>
+    <string name="feels_like_label">Voel Soos</string>
+
+    <string name="error_loading_weather">Fout met laai van weerdata</string>
+
+    <string name="saved_cities_title">Gepreemde Stede</string>
+    <string name="add_city">Voeg Stad by</string>
+    <string name="add_city_cd">Voeg n nuwe stad by</string>
+    <string name="saved_cities_list_cd">Lys van gestoorde stede</string>
+    <string name="no_cities_cd">Geen gestoorde stede illustrasie</string>
+    <string name="no_saved_cities">Nog geen gestoorde stede nie</string>
+    <string name="no_saved_cities_desc">Voeg stede by om vinnig hul weer te kyk</string>
+    <string name="quick_tips">Vinnige wenke:</string>
+    <string name="quick_tip_set_primary">Tik n stad om dit as hoofligging te stel</string>
+    <string name="quick_tip_long_press_remove">Lang druk om n stad te verwyder</string>
+
+
+    <string name="signup_app_logo_cd">SkyCast Logo</string>
+    <string name="signup_title">Sluit aan by SkyCast</string>
+    <string name="signup_prompt">Skep jou rekening</string>
+    <string name="signup_display_name_hint">Vertoonnaam (Opsioneel)</string>
+    <string name="signup_email_hint">E-pos</string>
+    <string name="signup_password_hint">Wagwoord</string>
+    <string name="signup_confirm_password_hint">Bevestig wagwoord</string>
+    <string name="signup_remember_me">Onthou my</string>
+    <string name="signup_button">Skep rekening</string>
+    <string name="login_baba">Reeds n rekening? Teken in</string>
+    <string name="signup_terms_privacy">Deur n rekening te skep, stem jy in tot ons Terme en Privaatheidsbeleid</string>
+
+</resources>

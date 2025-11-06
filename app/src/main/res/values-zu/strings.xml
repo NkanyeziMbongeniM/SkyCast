@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyCast</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_title">Siyakwamukela ku-SkyCast</string>
+    <string name="sign_in_prompt">Ngena ngemvume ukuze uqhubeke</string>
+    <string name="email_hint">I-imeyili</string>
+    <string name="password_hint">Iphasiwedi</string>
+    <string name="remember_me">Khumbula mina</string>
+    <string name="forgot_password">Ukhohlwe iphasiwedi?</string>
+    <string name="login_button">Ngena</string>
+    <string name="login_button_cd">Inkinobho yokungena</string>
+    <string name="create_account">Dala i-akhawunti</string>
+    <string name="terms_privacy">Ngokungena uyavuma imigomo yethu nenqubomgomo yobumfihlo</string>
+    <string name="logo_description">Isithonjana se-SkyCast</string>
+
+    <!-- Profile / Settings -->
+    <string name="profile_title">Iphrofayela</string>
+    <string name="preferences_title">Izintandokazi</string>
+    <string name="temperature_units">Amayunithi okushisa</string>
+    <string name="temperature_units_desc">Khetha phakathi kwe-Celsius ne-Fahrenheit</string>
+    <string name="dark_mode">Imodi emnyama</string>
+    <string name="dark_mode_desc">Shintsha kuya kuthimu emnyama</string>
+    <string name="push_notifications">Izaziso eziphushwayo</string>
+    <string name="push_notifications_desc">Izexwayiso zesimo sezulu nezibuyekezo</string>
+    <string name="saved_cities">Amadolobha agcinwe</string>
+    <string name="manage_button">Phatha</string>
+    <string name="language_label">Ulimi</string>
+    <string name="language_desc">Khetha ulimi lohlelo lokusebenza</string>
+    <string name="account_title">Akhawunti</string>
+    <string name="change_password">Shintsha iphasiwedi</string>
+    <string name="logout">Phuma</string>
+    <string name="delete_account">Susa i-akhawunti</string>
+    <string name="daily_weather_forecast">Isimo Sezulu Sasemini</string>
+    <string name="accuweather_logo_cd">AccuWeather Logo</string>
+
+    <string name="hint_enter_city">Faka igama ledolobha</string>
+    <string name="button_search_weather">Sesha Isimo Sezulu</string>
+    <string name="weather_description_placeholder">Incazelo Yesimo Sezulu</string>
+    <string name="feels_like_label">Kuzwakala Kunjani</string>
+    <string name="error_loading_weather">Iphutha ekulayisheni idatha yesimo sezulu</string>
+
+    <string name="back_arrow">←</string>
+    <string name="city_name_placeholder">Idolobha</string>
+    <string name="date_placeholder">Usuku</string>
+    <string name="day_icon_cd">Isithonjana sesimo sasekuseni</string>
+    <string name="night_icon_cd">Isithonjana sesimo sasebusuku</string>
+    <string name="day_label">Usuku</string>
+    <string name="night_label">Ubuthongo</string>
+    <string name="clear_label">Kucacile</string>
+    <string name="temperature_range">Ububanzi bezinga lokushisa</string>
+    <string name="high_label">Phezulu</string>
+    <string name="low_label">Phansi</string>
+    <string name="wind_label">Umoya</string>
+    <string name="humidity_label">Umbila</string>
+    <string name="uv_index_label">I-UV Index</string>
+    <string name="precipitation_label">Imvula</string>
+    <string name="no_precipitation">Ayikho imvula</string>
+    <string name="visibility_label">Ukubonakala</string>
+    <string name="pressure_label">Ucingo/Ingcindezi</string>
+    <string name="clouds_label">Amagagasi</string>
+    <string name="sun_label">Ilanga</string>
+
+    <string name="saved_cities_title">Amadolobha Agcinwe</string>
+    <string name="add_city">Engeza Idolobha</string>
+    <string name="add_city_cd">Engeza idolobha elisha</string>
+    <string name="saved_cities_list_cd">Uhlu lamadolobha agcinwe</string>
+    <string name="no_cities_cd">Isithombe sokungabi namadolobha</string>
+    <string name="no_saved_cities">Awunamadolobha agcinwe okwamanje</string>
+    <string name="no_saved_cities_desc">Faka amadolobha ukuze ubuke isimo sezulu ngokushesha</string>
+    <string name="quick_tips">Amacebiso Asheshayo:</string>
+    <string name="quick_tip_set_primary">Thepha idolobha ukuze ulibeke njengendawo yakho enkulu</string>
+    <string name="quick_tip_long_press_remove">Cindezela isikhathi eside ukuze ususe idolobha</string>
+
+
+    <string name="signup_app_logo_cd">SkyCast Logo</string>
+    <string name="signup_title">Joyina iSkyCast</string>
+    <string name="signup_prompt">Dala i-akhawunti yakho</string>
+    <string name="signup_display_name_hint">Igama lokubonisa (Okuzikhethela)</string>
+    <string name="signup_email_hint">I-imeyili</string>
+    <string name="signup_password_hint">Iphasiwedi</string>
+    <string name="signup_confirm_password_hint">Qinisekisa iphasiwedi</string>
+    <string name="signup_remember_me">Ngikhumbule</string>
+    <string name="signup_button">Dala i-akhawunti</string>
+    <string name="login_baba">Sekunayo i-akhawunti? Ngena ngemvume</string>
+    <string name="signup_terms_privacy">Ngokudala i-akhawunti, uyavuma emigomeni yethu nezimiso zobumfihlo</string>
+</resources>

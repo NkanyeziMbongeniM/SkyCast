@@ -1,0 +1,44 @@
+# Gradle and build files
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration (machine-specific)
+local.properties
+apikey.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+navigation.json
+output.json
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Log files
+*.log
+
+# Kotlin / Java build cache
+.kotlinc/
+
+# Android Gradle Plugin caches
+
+**/intermediates/
+**/generated/
+**/out/
+
+# Asset wizard and editor configs
+.idea/caches/
+.i

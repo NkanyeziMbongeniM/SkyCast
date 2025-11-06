@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- SkyCast Theme Colors -->
+    <color name="primary_blue">#1976D2</color>
+    <color name="primary_blue_dark">#1565C0</color>
+    <color name="primary_blue_light">#42A5F5</color>
+    
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_orange_light">#FFB74D</color>
+    
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_dark">#303030</color>
+    
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#424242</color>
+    
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#BDBDBD</color>
+    
+    <!-- Weather specific colors -->
+    <color name="sunny_gradient_start">#FFE65100</color>
+    <color name="sunny_gradient_end">#FFFFC107</color>
+    <color name="cloudy_gradient_start">#FF607D8B</color>
+    <color name="cloudy_gradient_end">#FF90A4AE</color>
+    <color name="rainy_gradient_start">#FF37474F</color>
+    <color name="rainy_gradient_end">#FF546E7A</color>
+</resources>
